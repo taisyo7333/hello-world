@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: hello-world
+  description: DEMO service for app-dev
+  annotations:
+    github.com/project-slug: taisyo7333/hello-world
+    backstage.io/kubernetes-id: hello-world
+    backstage.io/kubernetes-namespace: app-dev
+    argocd/app-name: app-dev-hello-world
+spec:
+  type: service
+  lifecycle: experimental
+  owner: platform-team
